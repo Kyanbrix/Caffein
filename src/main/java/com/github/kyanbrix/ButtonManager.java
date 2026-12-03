@@ -3,7 +3,7 @@ package com.github.kyanbrix;
 import com.github.kyanbrix.component.button.*;
 import com.github.kyanbrix.component.slashcommand.ClassSkills;
 import com.github.kyanbrix.component.slashcommand.CollectionChests;
-import com.github.kyanbrix.component.slashcommand.LastFm;
+import com.github.kyanbrix.component.slashcommand.ListenBrainz;
 import com.github.kyanbrix.component.slashcommand.QuestView;
 import com.github.kyanbrix.component.slashcommand.Shop;
 import net.dv8tion.jda.api.events.interaction.component.ButtonInteractionEvent;
@@ -42,8 +42,8 @@ public class ButtonManager extends ListenerAdapter {
 
             String[] split = id.split(":");
 
-           if (split[0].equals(LastFm.BUTTON_PREFIX)) {
-               LastFm.handleButton(event);
+           if (split[0].equals(ListenBrainz.BUTTON_PREFIX)) {
+               ListenBrainz.handleButton(event);
                return;
            }
 
