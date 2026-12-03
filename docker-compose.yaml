@@ -19,14 +19,10 @@ services:
       - TAVILY_KEY=${TAVILY_KEY}
       - GOOGLE_CSE_ID=${SEARCH_ENGINE_ID}
       - GOOGLE_API_KEY=${GOOGLE_API_KEY}
-      - LAST_FM_API_KEY=${LAST_FM_API_KEY}
-      - LAST_FM_SECRET_KEY=${LAST_FM_SECRET_KEY}
       - SPOTIFY_CLIENT_ID=${SPOTIFY_CLIENT_ID}
       - SPOTIFY_CLIENT_SECRET=${SPOTIFY_CLIENT_SECRET}
       - GEO_API=${GEO_API}
       - SCRAPE_API_KEY=${SCRAPE_API_KEY}
-    ports:
-      - "8080:8080"
 
   cloudflare_tunnel:
     image: cloudflare/cloudflared:latest
