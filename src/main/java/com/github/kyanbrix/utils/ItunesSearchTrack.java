@@ -11,7 +11,6 @@ import org.slf4j.LoggerFactory;
 
 import java.util.concurrent.TimeUnit;
 
-/** Album art from the iTunes Search API, the last fallback when Last.fm and Spotify have none. */
 public final class ItunesSearchTrack {
 
     private static final Logger log = LoggerFactory.getLogger(ItunesSearchTrack.class);
