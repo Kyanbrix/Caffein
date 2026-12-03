@@ -7,7 +7,6 @@ import com.github.kyanbrix.component.slashcommand.*;
 import com.github.kyanbrix.config.database.ConnectionPool;
 import com.github.kyanbrix.features.*;
 import com.github.kyanbrix.features.chatfilter.DiscordInvitesChatFilter;
-import com.github.kyanbrix.utils.CallbackServer;
 import com.github.kyanbrix.utils.cache.WikiCacheManager;
 import net.dv8tion.jda.api.JDA;
 import net.dv8tion.jda.api.JDABuilder;
@@ -119,19 +118,12 @@ public class Caffein extends ListenerAdapter {
                 new TopArtists(),
                 new Transcribe(),
                 new RecentlyPlayingTracks(),
-                new LastFm(),
+                new ListenBrainz(),
                 new SearchLyrics(),
                 new Shop(),
                 new CollectionChests()
         );
         slashmanager.addContextCommands(new Transcribe.MessageMenu());
-
-        // The Last.fm login callback; the bot still works without it, so a failure here isn't fatal
-        try {
-            new CallbackServer().start();
-        } catch (Exception e) {
-            log.error("Failed to start the callback server, so /fm link won't work", e);
-        }
 
 
         jda = JDABuilder.create(
