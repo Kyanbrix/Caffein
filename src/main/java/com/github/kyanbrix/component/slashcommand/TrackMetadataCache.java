@@ -22,12 +22,12 @@ public class TrackMetadataCache {
     private TrackMetadataCache() {}
 
     /**
-     * Artwork for a track, trying the art Last.fm already sent first, then
-     * Spotify, then iTunes. Blocks on network calls on a cache miss.
+     * Artwork for a track, trying the cover ListenBrainz already pointed at first,
+     * then Spotify, then iTunes. Blocks on network calls on a cache miss.
      *
-     * @param lastFmImageUrl the image from the Last.fm response, or null if it had none
+     * @param knownImageUrl a Cover Art Archive image from the ListenBrainz response, or null if it had none
      */
-    public static TrackMetadata getOrFetchMetadata(String artist, String trackName, String lastFmImageUrl) {
+    public static TrackMetadata getOrFetchMetadata(String artist, String trackName, String knownImageUrl) {
         // Case-sensitive: differently cased names can be different artists
         String cacheKey = artist + "\u0000" + trackName;
 
@@ -36,7 +36,7 @@ public class TrackMetadataCache {
             return cached;
         }
 
-        String artworkUrl = lastFmImageUrl;
+        String artworkUrl = knownImageUrl;
         if (artworkUrl == null) {
             artworkUrl = new SpotifySearchAlbumImage(trackName, artist).getSongImage();
         }
@@ -46,11 +46,11 @@ public class TrackMetadataCache {
 
         if (artworkUrl == null) {
             // Not cached: the sources may just have been unreachable this time
-            return new TrackMetadata(null, Constant.LAST_FM_RED);
+            return new TrackMetadata(null, Constant.LISTENBRAINZ_ORANGE);
         }
 
         Color accentColor = ImageColorExtractor.getColor(artworkUrl);
-        TrackMetadata metadata = new TrackMetadata(artworkUrl, accentColor != null ? accentColor : Constant.LAST_FM_RED);
+        TrackMetadata metadata = new TrackMetadata(artworkUrl, accentColor != null ? accentColor : Constant.LISTENBRAINZ_ORANGE);
         CACHE.put(cacheKey, metadata);
         return metadata;
     }
