@@ -50,8 +50,8 @@ final class MusicBrainzClient {
 
     /**
      * Who's credited on a song: the best-scoring recording titled {@code title} whose
-     * credits include an artist named {@code artistName}. Last.fm merges artists whose
-     * names differ only in casing, so the name is compared ignoring case here, and the
+     * credits include an artist named {@code artistName}. Chart names can carry another
+     * artist's casing, so the name is compared ignoring case here, and the
      * song decides which of them it really is. Null when nothing matches well enough.
      */
     static CreditedArtist creditedArtist(String title, String artistName) {
