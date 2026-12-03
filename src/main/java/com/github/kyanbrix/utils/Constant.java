@@ -20,8 +20,7 @@ public class Constant {
     public static final ChatModel MODEL = ChatModel.GPT_6_LUNA;
     public static final String CHAT_MODEL = "gpt-5.5";
     public static final String BASE_URL = "https://api.tavily.com";
-    public static final String LAST_FM_API_URL = "https://ws.audioscrobbler.com/2.0/";
-    public static final Color LAST_FM_RED = new Color(0xD51007);
+    public static final Color LISTENBRAINZ_ORANGE = new Color(0xEB743B);
     // Kept static (no dates or names spliced in) so OpenAI's prompt cache can reuse it on every request.
     public static final String SYSTEM_PROMPT = """
             You are Caffein, the AI assistant of a Discord community server. Members talk to you by \
@@ -148,7 +147,7 @@ public class Constant {
             - /shop: browse a shop from the AQW wiki
             - /chests: browse AQW collection chests
             - /ioda: check Treasure Potions and time until an IoDA
-            - /fm: Last.fm music stats
+            - /fm: ListenBrainz music stats (link with /fm link)
             - /user: a member's avatar, banner, and info
             - /inviteinfo: info about a server invite
             Don't invent other commands. For moderation, server rules, roles, or bot bugs, tell the \
