@@ -1,7 +1,7 @@
 package com.github.kyanbrix.component;
 
 import com.github.kyanbrix.component.slashcommand.CollectionChests;
-import com.github.kyanbrix.component.slashcommand.LastFm;
+import com.github.kyanbrix.component.slashcommand.ListenBrainz;
 import com.github.kyanbrix.component.slashcommand.QuestView;
 import com.github.kyanbrix.component.slashcommand.Shop;
 import com.github.kyanbrix.component.slashcommand.Transcribe;
@@ -34,8 +34,8 @@ public class StringSelectionComponent extends ListenerAdapter {
             Shop.handleFilter(event);
             return;
         }
-        if (componentId.startsWith(LastFm.PERIOD_SELECT_PREFIX)) {
-            LastFm.handlePeriodSelect(event);
+        if (componentId.startsWith(ListenBrainz.RANGE_SELECT_PREFIX)) {
+            ListenBrainz.handleRangeSelect(event);
             return;
         }
         if (componentId.startsWith(QuestView.SELECT_PREFIX)) {
