@@ -108,7 +108,6 @@ public class Caffein extends ListenerAdapter {
                 new GenerateVideo(),
                 new Transcribe(),
                 new Speak(),
-                new Transcribe(),
                 new Shop(),
                 new CollectionChests()
         );
