@@ -1,0 +1,3272 @@
+{
+  "reflection": [
+    {
+      "type": "android.os.Build$VERSION"
+    },
+    {
+      "type": "ch.qos.logback.classic.encoder.PatternLayoutEncoder",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "ch.qos.logback.classic.joran.SerializedModelConfigurator",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "ch.qos.logback.classic.spi.LogbackServiceProvider"
+    },
+    {
+      "type": "ch.qos.logback.classic.util.DefaultJoranConfigurator",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "ch.qos.logback.core.ConsoleAppender",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "ch.qos.logback.core.OutputStreamAppender",
+      "methods": [
+        {
+          "name": "setEncoder",
+          "parameterTypes": [
+            "ch.qos.logback.core.encoder.Encoder"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ch.qos.logback.core.encoder.Encoder"
+    },
+    {
+      "type": "ch.qos.logback.core.encoder.LayoutWrappingEncoder",
+      "methods": [
+        {
+          "name": "setParent",
+          "parameterTypes": [
+            "ch.qos.logback.core.spi.ContextAware"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ch.qos.logback.core.pattern.PatternLayoutEncoderBase",
+      "methods": [
+        {
+          "name": "setPattern",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ch.qos.logback.core.spi.ContextAware"
+    },
+    {
+      "type": "com.fasterxml.jackson.core.type.TypeReference"
+    },
+    {
+      "type": "com.fasterxml.jackson.databind.AbstractTypeResolver[]"
+    },
+    {
+      "type": "com.fasterxml.jackson.databind.deser.BeanDeserializerModifier[]"
+    },
+    {
+      "type": "com.fasterxml.jackson.databind.deser.Deserializers[]"
+    },
+    {
+      "type": "com.fasterxml.jackson.databind.deser.KeyDeserializers[]"
+    },
+    {
+      "type": "com.fasterxml.jackson.databind.deser.ValueInstantiators[]"
+    },
+    {
+      "type": "com.fasterxml.jackson.databind.ext.Java7SupportImpl",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.fasterxml.jackson.databind.ser.BeanSerializerModifier[]"
+    },
+    {
+      "type": "com.fasterxml.jackson.databind.ser.Serializers[]"
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.BLCHeader$DrainStatusRef",
+      "fields": [
+        {
+          "name": "drainStatus"
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.BaseMpscLinkedArrayQueueColdProducerFields",
+      "fields": [
+        {
+          "name": "producerLimit"
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.BaseMpscLinkedArrayQueueConsumerFields",
+      "fields": [
+        {
+          "name": "consumerIndex"
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.BaseMpscLinkedArrayQueueProducerFields",
+      "fields": [
+        {
+          "name": "producerIndex"
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.BoundedLocalCache",
+      "fields": [
+        {
+          "name": "refreshes"
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.PS",
+      "fields": [
+        {
+          "name": "key"
+        },
+        {
+          "name": "value"
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.PSW",
+      "fields": [
+        {
+          "name": "writeTime"
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.PSWMS",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.SSMS",
+      "fields": [
+        {
+          "name": "maximum"
+        },
+        {
+          "name": "weightedSize"
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.SSMSW",
+      "fields": [
+        {
+          "name": "FACTORY"
+        },
+        {
+          "name": "expiresAfterWriteNanos"
+        }
+      ]
+    },
+    {
+      "type": "com.github.benmanes.caffeine.cache.StripedBuffer",
+      "fields": [
+        {
+          "name": "tableBusy"
+        }
+      ]
+    },
+    {
+      "type": "com.google.re2j.Pattern"
+    },
+    {
+      "type": "com.openai.core.Enum"
+    },
+    {
+      "type": "com.openai.core.JsonArray",
+      "methods": [
+        {
+          "name": "values",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.core.JsonArray$Companion"
+    },
+    {
+      "type": "com.openai.core.JsonBoolean",
+      "methods": [
+        {
+          "name": "value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.core.JsonBoolean$Companion"
+    },
+    {
+      "type": "com.openai.core.JsonField"
+    },
+    {
+      "type": "com.openai.core.JsonField$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.core.JsonField$IsMissing",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.core.JsonField$Visitor"
+    },
+    {
+      "type": "com.openai.core.JsonMissing$Serializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.core.JsonObject",
+      "methods": [
+        {
+          "name": "values",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.core.JsonObject$Companion"
+    },
+    {
+      "type": "com.openai.core.JsonString",
+      "methods": [
+        {
+          "name": "value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.core.JsonString$Companion"
+    },
+    {
+      "type": "com.openai.core.JsonValue"
+    },
+    {
+      "type": "com.openai.core.JsonValue$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.core.JsonValue$Visitor"
+    },
+    {
+      "type": "com.openai.core.KnownValue",
+      "fields": [
+        {
+          "name": "value"
+        }
+      ]
+    },
+    {
+      "type": "com.openai.core.KnownValue$Companion"
+    },
+    {
+      "type": "com.openai.core.Params"
+    },
+    {
+      "type": "com.openai.core.http.Headers"
+    },
+    {
+      "type": "com.openai.core.http.QueryParams"
+    },
+    {
+      "type": "com.openai.models.ChatModel",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        },
+        {
+          "name": "_value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.ChatModel$Companion"
+    },
+    {
+      "type": "com.openai.models.ChatModel$Known"
+    },
+    {
+      "type": "com.openai.models.ChatModel$Value"
+    },
+    {
+      "type": "com.openai.models.Reasoning",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "int",
+            "kotlin.jvm.internal.DefaultConstructorMarker"
+          ]
+        },
+        {
+          "name": "_additionalProperties",
+          "parameterTypes": []
+        },
+        {
+          "name": "_context",
+          "parameterTypes": []
+        },
+        {
+          "name": "_effort",
+          "parameterTypes": []
+        },
+        {
+          "name": "_generateSummary",
+          "parameterTypes": []
+        },
+        {
+          "name": "_mode",
+          "parameterTypes": []
+        },
+        {
+          "name": "_summary",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.Reasoning$Builder"
+    },
+    {
+      "type": "com.openai.models.Reasoning$Companion"
+    },
+    {
+      "type": "com.openai.models.Reasoning$Context",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.Reasoning$Context$Companion"
+    },
+    {
+      "type": "com.openai.models.Reasoning$Context$Known"
+    },
+    {
+      "type": "com.openai.models.Reasoning$Context$Value"
+    },
+    {
+      "type": "com.openai.models.Reasoning$GenerateSummary"
+    },
+    {
+      "type": "com.openai.models.Reasoning$Mode",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.Reasoning$Mode$Companion"
+    },
+    {
+      "type": "com.openai.models.Reasoning$Mode$Known"
+    },
+    {
+      "type": "com.openai.models.Reasoning$Mode$Value"
+    },
+    {
+      "type": "com.openai.models.Reasoning$Summary"
+    },
+    {
+      "type": "com.openai.models.ReasoningEffort",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        },
+        {
+          "name": "_value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.ReasoningEffort$Companion"
+    },
+    {
+      "type": "com.openai.models.ReasoningEffort$Known"
+    },
+    {
+      "type": "com.openai.models.ReasoningEffort$Value"
+    },
+    {
+      "type": "com.openai.models.ResponseFormatText",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonValue"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.ResponseFormatText$Builder"
+    },
+    {
+      "type": "com.openai.models.ResponseFormatText$Companion"
+    },
+    {
+      "type": "com.openai.models.ResponsesModel"
+    },
+    {
+      "type": "com.openai.models.ResponsesModel$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.ResponsesModel$ResponsesOnlyModel",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.ResponsesModel$ResponsesOnlyModel$Companion"
+    },
+    {
+      "type": "com.openai.models.ResponsesModel$ResponsesOnlyModel$Known"
+    },
+    {
+      "type": "com.openai.models.ResponsesModel$ResponsesOnlyModel$Value"
+    },
+    {
+      "type": "com.openai.models.ResponsesModel$Serializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams",
+      "methods": [
+        {
+          "name": "model",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$Body",
+      "methods": [
+        {
+          "name": "_additionalProperties",
+          "parameterTypes": []
+        },
+        {
+          "name": "_input",
+          "parameterTypes": []
+        },
+        {
+          "name": "_instructions",
+          "parameterTypes": []
+        },
+        {
+          "name": "_model",
+          "parameterTypes": []
+        },
+        {
+          "name": "_responseFormat",
+          "parameterTypes": []
+        },
+        {
+          "name": "_speed",
+          "parameterTypes": []
+        },
+        {
+          "name": "_streamFormat",
+          "parameterTypes": []
+        },
+        {
+          "name": "_voice",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$Body$Builder"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$Body$Companion"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$Builder"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$Companion"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$ResponseFormat",
+      "methods": [
+        {
+          "name": "_value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$ResponseFormat$Companion"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$ResponseFormat$Known"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$ResponseFormat$Value"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$StreamFormat"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$Voice"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechCreateParams$Voice$Serializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechModel",
+      "methods": [
+        {
+          "name": "_value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechModel$Companion"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechModel$Known"
+    },
+    {
+      "type": "com.openai.models.audio.speech.SpeechModel$Value"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage",
+      "methods": [
+        {
+          "name": "_additionalProperties",
+          "parameterTypes": []
+        },
+        {
+          "name": "_content",
+          "parameterTypes": []
+        },
+        {
+          "name": "_phase",
+          "parameterTypes": []
+        },
+        {
+          "name": "_role",
+          "parameterTypes": []
+        },
+        {
+          "name": "_type",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Content"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Content$Serializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Phase"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Role",
+      "methods": [
+        {
+          "name": "_value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Role$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Role$Known"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Role$Value"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Type",
+      "methods": [
+        {
+          "name": "_value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Type$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Type$Known"
+    },
+    {
+      "type": "com.openai.models.responses.EasyInputMessage$Type$Value"
+    },
+    {
+      "type": "com.openai.models.responses.FunctionTool",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "int",
+            "kotlin.jvm.internal.DefaultConstructorMarker"
+          ]
+        },
+        {
+          "name": "_additionalProperties",
+          "parameterTypes": []
+        },
+        {
+          "name": "_allowedCallers",
+          "parameterTypes": []
+        },
+        {
+          "name": "_async",
+          "parameterTypes": []
+        },
+        {
+          "name": "_deferLoading",
+          "parameterTypes": []
+        },
+        {
+          "name": "_description",
+          "parameterTypes": []
+        },
+        {
+          "name": "_name",
+          "parameterTypes": []
+        },
+        {
+          "name": "_outputSchema",
+          "parameterTypes": []
+        },
+        {
+          "name": "_parameters",
+          "parameterTypes": []
+        },
+        {
+          "name": "_strict",
+          "parameterTypes": []
+        },
+        {
+          "name": "_type",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.FunctionTool$AllowedCaller"
+    },
+    {
+      "type": "com.openai.models.responses.FunctionTool$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.FunctionTool$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.FunctionTool$OutputSchema"
+    },
+    {
+      "type": "com.openai.models.responses.FunctionTool$Parameters",
+      "fields": [
+        {
+          "name": "additionalProperties"
+        }
+      ],
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.util.Map"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.FunctionTool$Parameters$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.FunctionTool$Parameters$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.Response",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "int",
+            "int",
+            "kotlin.jvm.internal.DefaultConstructorMarker"
+          ]
+        },
+        {
+          "name": "putAdditionalProperty",
+          "parameterTypes": [
+            "java.lang.String",
+            "com.openai.core.JsonValue"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.Response$AccessPrograms"
+    },
+    {
+      "type": "com.openai.models.responses.Response$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.Response$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.Response$Conversation"
+    },
+    {
+      "type": "com.openai.models.responses.Response$IncompleteDetails"
+    },
+    {
+      "type": "com.openai.models.responses.Response$Instructions"
+    },
+    {
+      "type": "com.openai.models.responses.Response$Instructions$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.Response$Metadata",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.util.Map"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.Response$Metadata$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.Response$Metadata$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.Response$Moderation"
+    },
+    {
+      "type": "com.openai.models.responses.Response$PromptCacheDiagnostics"
+    },
+    {
+      "type": "com.openai.models.responses.Response$PromptCacheOptions"
+    },
+    {
+      "type": "com.openai.models.responses.Response$PromptCacheRetention",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.Response$PromptCacheRetention$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.Response$PromptCacheRetention$Known"
+    },
+    {
+      "type": "com.openai.models.responses.Response$PromptCacheRetention$Value"
+    },
+    {
+      "type": "com.openai.models.responses.Response$ServiceTier",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.Response$ServiceTier$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.Response$ServiceTier$Known"
+    },
+    {
+      "type": "com.openai.models.responses.Response$ServiceTier$Value"
+    },
+    {
+      "type": "com.openai.models.responses.Response$ToolChoice"
+    },
+    {
+      "type": "com.openai.models.responses.Response$ToolChoice$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.Response$Truncation",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.Response$Truncation$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.Response$Truncation$Known"
+    },
+    {
+      "type": "com.openai.models.responses.Response$Truncation$Value"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams",
+      "methods": [
+        {
+          "name": "model",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$AccessPrograms"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Body",
+      "methods": [
+        {
+          "name": "_accessPrograms",
+          "parameterTypes": []
+        },
+        {
+          "name": "_additionalProperties",
+          "parameterTypes": []
+        },
+        {
+          "name": "_background",
+          "parameterTypes": []
+        },
+        {
+          "name": "_contextManagement",
+          "parameterTypes": []
+        },
+        {
+          "name": "_conversation",
+          "parameterTypes": []
+        },
+        {
+          "name": "_include",
+          "parameterTypes": []
+        },
+        {
+          "name": "_input",
+          "parameterTypes": []
+        },
+        {
+          "name": "_instructions",
+          "parameterTypes": []
+        },
+        {
+          "name": "_maxOutputTokens",
+          "parameterTypes": []
+        },
+        {
+          "name": "_maxToolCalls",
+          "parameterTypes": []
+        },
+        {
+          "name": "_metadata",
+          "parameterTypes": []
+        },
+        {
+          "name": "_model",
+          "parameterTypes": []
+        },
+        {
+          "name": "_moderation",
+          "parameterTypes": []
+        },
+        {
+          "name": "_parallelToolCalls",
+          "parameterTypes": []
+        },
+        {
+          "name": "_previousResponseId",
+          "parameterTypes": []
+        },
+        {
+          "name": "_prompt",
+          "parameterTypes": []
+        },
+        {
+          "name": "_promptCacheKey",
+          "parameterTypes": []
+        },
+        {
+          "name": "_promptCacheOptions",
+          "parameterTypes": []
+        },
+        {
+          "name": "_promptCacheRetention",
+          "parameterTypes": []
+        },
+        {
+          "name": "_reasoning",
+          "parameterTypes": []
+        },
+        {
+          "name": "_safetyIdentifier",
+          "parameterTypes": []
+        },
+        {
+          "name": "_serviceTier",
+          "parameterTypes": []
+        },
+        {
+          "name": "_store",
+          "parameterTypes": []
+        },
+        {
+          "name": "_streamOptions",
+          "parameterTypes": []
+        },
+        {
+          "name": "_temperature",
+          "parameterTypes": []
+        },
+        {
+          "name": "_text",
+          "parameterTypes": []
+        },
+        {
+          "name": "_toolChoice",
+          "parameterTypes": []
+        },
+        {
+          "name": "_tools",
+          "parameterTypes": []
+        },
+        {
+          "name": "_topLogprobs",
+          "parameterTypes": []
+        },
+        {
+          "name": "_topP",
+          "parameterTypes": []
+        },
+        {
+          "name": "_truncation",
+          "parameterTypes": []
+        },
+        {
+          "name": "_user",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Body$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Body$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$ContextManagement"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Conversation"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Input"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Input$Serializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Metadata"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Moderation"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$PromptCacheOptions"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$PromptCacheRetention"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$ServiceTier"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$StreamOptions"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$ToolChoice"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Truncation",
+      "methods": [
+        {
+          "name": "_value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Truncation$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Truncation$Known"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseCreateParams$Truncation$Value"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseError"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFormatTextConfig"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFormatTextConfig$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonValue"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Action"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Action$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Action$OpenPage",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Action$OpenPage$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Action$OpenPage$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Action$Search",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "int",
+            "kotlin.jvm.internal.DefaultConstructorMarker"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Action$Search$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Action$Search$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Action$Search$Source"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Status",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Status$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Status$Known"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseFunctionWebSearch$Status$Value"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseIncludable"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseInputItem$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseInputItem$Serializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputItem"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputItem$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Content"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Content$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Phase",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Phase$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Phase$Known"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Phase$Value"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Status",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Status$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Status$Known"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputMessage$Status$Value"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Annotation"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Annotation$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Annotation$UrlCitation",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Annotation$UrlCitation$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Annotation$UrlCitation$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Logprob"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Logprob$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Logprob$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseOutputText$Logprob$TopLogprob"
+    },
+    {
+      "type": "com.openai.models.responses.ResponsePrompt"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "int",
+            "kotlin.jvm.internal.DefaultConstructorMarker"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem$Content"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem$Content$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem$Content$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem$Status"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem$Summary"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem$Summary$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseReasoningItem$Summary$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseStatus",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseStatus$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseStatus$Known"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseStatus$Value"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseTextConfig",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseTextConfig$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseTextConfig$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseTextConfig$Verbosity",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseTextConfig$Verbosity$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseTextConfig$Verbosity$Known"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseTextConfig$Verbosity$Value"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseUsage",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseUsage$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseUsage$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseUsage$InputTokensDetails",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField"
+          ]
+        },
+        {
+          "name": "putAdditionalProperty",
+          "parameterTypes": [
+            "java.lang.String",
+            "com.openai.core.JsonValue"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseUsage$InputTokensDetails$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseUsage$InputTokensDetails$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseUsage$OutputTokensDetails",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ResponseUsage$OutputTokensDetails$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ResponseUsage$OutputTokensDetails$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.Tool"
+    },
+    {
+      "type": "com.openai.models.responses.Tool$Deserializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.Tool$Serializer",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceAllowed"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceAllowed$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceAllowed$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceAllowed$Mode"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceAllowed$Tool"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceApplyPatch"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceApplyPatch$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceApplyPatch$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceCustom"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceCustom$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceCustom$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceFunction"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceFunction$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceFunction$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceMcp"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceMcp$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceMcp$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceOptions",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceOptions$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceOptions$Known"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceOptions$Value"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceShell"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceShell$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceShell$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceTypes"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceTypes$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceTypes$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.ToolChoiceTypes$Type"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField"
+          ]
+        },
+        {
+          "name": "putAdditionalProperty",
+          "parameterTypes": [
+            "java.lang.String",
+            "com.openai.core.JsonValue"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$SearchContentType",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$SearchContentType$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$SearchContentType$Known"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$SearchContentType$Value"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$SearchContextSize",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$SearchContextSize$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$SearchContextSize$Known"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$SearchContextSize$Value"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$Type",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$Type$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$Type$Known"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$Type$Value"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$UserLocation",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonValue",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$UserLocation$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchPreviewTool$UserLocation$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "int",
+            "kotlin.jvm.internal.DefaultConstructorMarker"
+          ]
+        },
+        {
+          "name": "_additionalProperties",
+          "parameterTypes": []
+        },
+        {
+          "name": "_externalWebAccess",
+          "parameterTypes": []
+        },
+        {
+          "name": "_filters",
+          "parameterTypes": []
+        },
+        {
+          "name": "_searchContextSize",
+          "parameterTypes": []
+        },
+        {
+          "name": "_type",
+          "parameterTypes": []
+        },
+        {
+          "name": "_userLocation",
+          "parameterTypes": []
+        },
+        {
+          "name": "putAdditionalProperty",
+          "parameterTypes": [
+            "java.lang.String",
+            "com.openai.core.JsonValue"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$Filters"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$SearchContextSize",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        },
+        {
+          "name": "_value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$SearchContextSize$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$SearchContextSize$Known"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$SearchContextSize$Value"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$Type",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        },
+        {
+          "name": "_value",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$Type$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$Type$Known"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$Type$Value"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$UserLocation",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField",
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$UserLocation$Builder"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$UserLocation$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$UserLocation$Type",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "com.openai.core.JsonField"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$UserLocation$Type$Companion"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$UserLocation$Type$Known"
+    },
+    {
+      "type": "com.openai.models.responses.WebSearchTool$UserLocation$Type$Value"
+    },
+    {
+      "type": "com.sun.crypto.provider.AESCipher$General",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.ARCFOURCipher",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.ChaCha20Cipher$ChaCha20Poly1305",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.DESCipher",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.DESedeCipher",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.DHParameters",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.GaloisCounterMode$AESGCM",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.HKDFKeyDerivation$HKDFSHA256",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "javax.crypto.KDFParameters"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.HKDFKeyDerivation$HKDFSHA384",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "javax.crypto.KDFParameters"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.HmacCore$HmacSHA256",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.HmacCore$HmacSHA384",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA1",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA224",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA256",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA384",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.PBKDF2Core$HmacSHA512",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.crypto.provider.TlsMasterSecretGenerator",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.sun.org.apache.xerces.internal.jaxp.SAXParserFactoryImpl",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "com.zaxxer.hikari.HikariConfig",
+      "allDeclaredFields": true,
+      "allDeclaredMethods": true,
+      "allPublicMethods": true,
+      "allDeclaredConstructors": true
+    },
+    {
+      "type": "com.zaxxer.hikari.HikariConfigMXBean",
+      "allPublicMethods": true
+    },
+    {
+      "type": "com.zaxxer.hikari.HikariDataSource",
+      "allPublicMethods": true
+    },
+    {
+      "type": "com.zaxxer.hikari.pool.PoolBase"
+    },
+    {
+      "type": "com.zaxxer.hikari.pool.PoolEntry"
+    },
+    {
+      "type": "com.zaxxer.hikari.util.ConcurrentBag$IConcurrentBagEntry[]"
+    },
+    {
+      "type": "java.io.Serializable"
+    },
+    {
+      "type": "java.lang.Boolean",
+      "jniAccessible": true,
+      "methods": [
+        {
+          "name": "getBoolean",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.lang.Class",
+      "methods": [
+        {
+          "name": "isRecord",
+          "parameterTypes": []
+        },
+        {
+          "name": "isSealed",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.ClassValue"
+    },
+    {
+      "type": "java.lang.Comparable"
+    },
+    {
+      "type": "java.lang.Double"
+    },
+    {
+      "type": "java.lang.Iterable"
+    },
+    {
+      "type": "java.lang.Number"
+    },
+    {
+      "type": "java.lang.Object"
+    },
+    {
+      "type": "java.lang.Object[]"
+    },
+    {
+      "type": "java.lang.SecurityManager",
+      "methods": [
+        {
+          "name": "checkPermission",
+          "parameterTypes": [
+            "java.security.Permission"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.lang.String"
+    },
+    {
+      "type": "java.lang.System",
+      "methods": [
+        {
+          "name": "getSecurityManager",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "java.lang.constant.Constable"
+    },
+    {
+      "type": "java.lang.constant.ConstantDesc"
+    },
+    {
+      "type": "java.lang.ref.Cleaner",
+      "methods": [
+        {
+          "name": "create",
+          "parameterTypes": []
+        },
+        {
+          "name": "register",
+          "parameterTypes": [
+            "java.lang.Object",
+            "java.lang.Runnable"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.security.AccessController",
+      "methods": [
+        {
+          "name": "doPrivileged",
+          "parameterTypes": [
+            "java.security.PrivilegedExceptionAction"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "java.security.AlgorithmParametersSpi"
+    },
+    {
+      "type": "java.security.KeyStoreSpi"
+    },
+    {
+      "type": "java.security.interfaces.ECPrivateKey"
+    },
+    {
+      "type": "java.security.interfaces.ECPublicKey"
+    },
+    {
+      "type": "java.security.interfaces.RSAPrivateKey"
+    },
+    {
+      "type": "java.security.interfaces.RSAPublicKey"
+    },
+    {
+      "type": "java.sql.SQLException"
+    },
+    {
+      "type": "java.sql.Statement[]"
+    },
+    {
+      "type": "java.util.AbstractCollection"
+    },
+    {
+      "type": "java.util.AbstractMap"
+    },
+    {
+      "type": "java.util.Collection"
+    },
+    {
+      "type": "java.util.Collections$SingletonMap"
+    },
+    {
+      "type": "java.util.Collections$UnmodifiableCollection"
+    },
+    {
+      "type": "java.util.Collections$UnmodifiableList"
+    },
+    {
+      "type": "java.util.Collections$UnmodifiableMap"
+    },
+    {
+      "type": "java.util.Collections$UnmodifiableRandomAccessList"
+    },
+    {
+      "type": "java.util.ImmutableCollections$AbstractImmutableCollection"
+    },
+    {
+      "type": "java.util.ImmutableCollections$AbstractImmutableList"
+    },
+    {
+      "type": "java.util.ImmutableCollections$AbstractImmutableMap"
+    },
+    {
+      "type": "java.util.ImmutableCollections$List12"
+    },
+    {
+      "type": "java.util.ImmutableCollections$Map1"
+    },
+    {
+      "type": "java.util.ImmutableCollections$MapN"
+    },
+    {
+      "type": "java.util.List"
+    },
+    {
+      "type": "java.util.Map"
+    },
+    {
+      "type": "java.util.Optional"
+    },
+    {
+      "type": "java.util.RandomAccess"
+    },
+    {
+      "type": "javax.net.ssl.SNIHostName",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "javax.net.ssl.SSLParameters",
+      "methods": [
+        {
+          "name": "setServerNames",
+          "parameterTypes": [
+            "java.util.List"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "kotlin.Any"
+    },
+    {
+      "type": "kotlin.Boolean"
+    },
+    {
+      "type": "kotlin.Double"
+    },
+    {
+      "type": "kotlin.Function1"
+    },
+    {
+      "type": "kotlin.Int"
+    },
+    {
+      "type": "kotlin.Long"
+    },
+    {
+      "type": "kotlin.Metadata",
+      "methods": [
+        {
+          "name": "bv",
+          "parameterTypes": []
+        },
+        {
+          "name": "d1",
+          "parameterTypes": []
+        },
+        {
+          "name": "d2",
+          "parameterTypes": []
+        },
+        {
+          "name": "k",
+          "parameterTypes": []
+        },
+        {
+          "name": "mv",
+          "parameterTypes": []
+        },
+        {
+          "name": "pn",
+          "parameterTypes": []
+        },
+        {
+          "name": "xi",
+          "parameterTypes": []
+        },
+        {
+          "name": "xs",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "kotlin.Nothing"
+    },
+    {
+      "type": "kotlin.Number"
+    },
+    {
+      "type": "kotlin.SafePublicationLazyImpl"
+    },
+    {
+      "type": "kotlin.String"
+    },
+    {
+      "type": "kotlin.Unit"
+    },
+    {
+      "type": "kotlin.collections.List"
+    },
+    {
+      "type": "kotlin.collections.Map"
+    },
+    {
+      "type": "kotlin.collections.MutableMap"
+    },
+    {
+      "type": "kotlin.jvm.internal.DefaultConstructorMarker"
+    },
+    {
+      "type": "kotlin.reflect.jvm.internal.ReflectionFactoryImpl",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "kotlin.reflect.jvm.internal.impl.load.java.ErasedOverridabilityCondition"
+    },
+    {
+      "type": "kotlin.reflect.jvm.internal.impl.load.java.FieldOverridabilityCondition"
+    },
+    {
+      "type": "kotlin.reflect.jvm.internal.impl.load.java.JavaIncompatibilityRulesOverridabilityCondition"
+    },
+    {
+      "type": "kotlin.reflect.jvm.internal.impl.resolve.scopes.DescriptorKindFilter",
+      "fields": [
+        {
+          "name": "ALL"
+        },
+        {
+          "name": "CALLABLES"
+        },
+        {
+          "name": "CLASSIFIERS"
+        },
+        {
+          "name": "Companion"
+        },
+        {
+          "name": "FUNCTIONS"
+        },
+        {
+          "name": "NON_SINGLETON_CLASSIFIERS"
+        },
+        {
+          "name": "PACKAGES"
+        },
+        {
+          "name": "SINGLETON_CLASSIFIERS"
+        },
+        {
+          "name": "TYPE_ALIASES"
+        },
+        {
+          "name": "VALUES"
+        },
+        {
+          "name": "VARIABLES"
+        }
+      ]
+    },
+    {
+      "type": "kotlin.reflect.jvm.internal.impl.serialization.deserialization.builtins.BuiltInsLoaderImpl"
+    },
+    {
+      "type": "net.dv8tion.jda.api.entities.Guild[]"
+    },
+    {
+      "type": "net.dv8tion.jda.api.entities.Member[]"
+    },
+    {
+      "type": "net.dv8tion.jda.api.entities.Role[]"
+    },
+    {
+      "type": "net.dv8tion.jda.api.entities.ScheduledEvent[]"
+    },
+    {
+      "type": "net.dv8tion.jda.api.entities.ThreadMember[]"
+    },
+    {
+      "type": "net.dv8tion.jda.api.entities.User[]"
+    },
+    {
+      "type": "net.dv8tion.jda.api.entities.channel.forums.ForumTag[]"
+    },
+    {
+      "type": "net.dv8tion.jda.api.entities.emoji.RichCustomEmoji[]"
+    },
+    {
+      "type": "net.dv8tion.jda.api.entities.sticker.GuildSticker[]"
+    },
+    {
+      "type": "net.dv8tion.jda.api.hooks.ListenerAdapter",
+      "methods": [
+        {
+          "name": "onCommandAutoCompleteIntera",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.interactions.commands.CommandAutoCompleteInteraction"
+          ]
+        },
+        {
+          "name": "onCommandAutoCompleteInteraction",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.interaction.command.CommandAutoCompleteInteractionEvent"
+          ]
+        },
+        {
+          "name": "onCommandIntera",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.interactions.commands.CommandInteraction"
+          ]
+        },
+        {
+          "name": "onCommandInteractionPa",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.interactions.commands.CommandInteractionPayload"
+          ]
+        },
+        {
+          "name": "onGatewayPing",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.GatewayPingEvent"
+          ]
+        },
+        {
+          "name": "onGenericAutoCompleteInteraction",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.interaction.GenericAutoCompleteInteractionEvent"
+          ]
+        },
+        {
+          "name": "onGenericCommandInteraction",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.interaction.command.GenericCommandInteractionEvent"
+          ]
+        },
+        {
+          "name": "onGenericGuild",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.guild.GenericGuildEvent"
+          ]
+        },
+        {
+          "name": "onGenericInteractionCreate",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.interaction.GenericInteractionCreateEvent"
+          ]
+        },
+        {
+          "name": "onGenericMessage",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.message.GenericMessageEvent"
+          ]
+        },
+        {
+          "name": "onGenericSession",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.session.GenericSessionEvent"
+          ]
+        },
+        {
+          "name": "onGenericUser",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.user.GenericUserEvent"
+          ]
+        },
+        {
+          "name": "onGenericUserUpdate",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.user.update.GenericUserUpdateEvent"
+          ]
+        },
+        {
+          "name": "onGuildReady",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.guild.GuildReadyEvent"
+          ]
+        },
+        {
+          "name": "onHttpRequest",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.http.HttpRequestEvent"
+          ]
+        },
+        {
+          "name": "onIAutoCompleteCal",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.interactions.callbacks.IAutoCompleteCallback"
+          ]
+        },
+        {
+          "name": "onIDeferrableCal",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.interactions.callbacks.IDeferrableCallback"
+          ]
+        },
+        {
+          "name": "onIModalCal",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.interactions.callbacks.IModalCallback"
+          ]
+        },
+        {
+          "name": "onIReplyCal",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.interactions.callbacks.IReplyCallback"
+          ]
+        },
+        {
+          "name": "onISnow",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.entities.ISnowflake"
+          ]
+        },
+        {
+          "name": "onIntera",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.interactions.Interaction"
+          ]
+        },
+        {
+          "name": "onMessageReceived",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.message.MessageReceivedEvent"
+          ]
+        },
+        {
+          "name": "onMessageUpdate",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.message.MessageUpdateEvent"
+          ]
+        },
+        {
+          "name": "onReady",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.session.ReadyEvent"
+          ]
+        },
+        {
+          "name": "onSlashCommandIntera",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.interactions.commands.SlashCommandInteraction"
+          ]
+        },
+        {
+          "name": "onSlashCommandInteraction",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.interaction.command.SlashCommandInteractionEvent"
+          ]
+        },
+        {
+          "name": "onStatusChange",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.StatusChangeEvent"
+          ]
+        },
+        {
+          "name": "onUserUpdateFlags",
+          "parameterTypes": [
+            "net.dv8tion.jda.api.events.user.update.UserUpdateFlagsEvent"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "net.dv8tion.jda.api.managers.AudioManager[]"
+    },
+    {
+      "type": "net.dv8tion.jda.internal.entities.GuildVoiceStateImpl[]"
+    },
+    {
+      "type": "net.dv8tion.jda.internal.utils.FallbackLogger",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.String"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "org.jsoup.helper.HttpClientExecutor"
+    },
+    {
+      "type": "org.postgresql.Driver"
+    },
+    {
+      "type": "org.postgresql.core.QueryExecutorCloseAction"
+    },
+    {
+      "type": "org.postgresql.jdbc.PgStatement"
+    },
+    {
+      "type": "org.slf4j.spi.SLF4JServiceProvider"
+    },
+    {
+      "type": "sun.management.VMManagementImpl",
+      "jniAccessible": true,
+      "fields": [
+        {
+          "name": "compTimeMonitoringSupport"
+        },
+        {
+          "name": "currentThreadCpuTimeSupport"
+        },
+        {
+          "name": "objectMonitorUsageSupport"
+        },
+        {
+          "name": "otherThreadCpuTimeSupport"
+        },
+        {
+          "name": "remoteDiagnosticCommandsSupport"
+        },
+        {
+          "name": "synchronizerUsageSupport"
+        },
+        {
+          "name": "threadAllocatedMemorySupport"
+        },
+        {
+          "name": "threadContentionMonitoringSupport"
+        }
+      ]
+    },
+    {
+      "type": "sun.security.pkcs12.PKCS12KeyStore",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.pkcs12.PKCS12KeyStore$DualFormatPKCS12",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.DSA$SHA224withDSA",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.DSA$SHA256withDSA",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.JavaKeyStore$DualFormatJKS",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.JavaKeyStore$JKS",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.NativePRNG",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.security.SecureRandomParameters"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA2$SHA224",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA2$SHA256",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA5$SHA384",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.SHA5$SHA512",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.X509Factory",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.provider.certpath.PKIXCertPathValidator",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.rsa.PSSParameters",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.rsa.RSAKeyFactory$Legacy",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.rsa.RSAPSSSignature",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.rsa.RSASignature$SHA224withRSA",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.ssl.KeyManagerFactoryImpl$SunX509",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.ssl.SSLContextImpl$DefaultSSLContext",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.ssl.SSLContextImpl$TLSContext",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.ssl.TrustManagerFactoryImpl$PKIXFactory",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": []
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.AuthorityInfoAccessExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.AuthorityKeyIdentifierExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.BasicConstraintsExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.CRLDistributionPointsExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.CertificatePoliciesExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.ExtendedKeyUsageExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.KeyUsageExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.NetscapeCertTypeExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.PrivateKeyUsageExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.SubjectAlternativeNameExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.security.x509.SubjectKeyIdentifierExtension",
+      "methods": [
+        {
+          "name": "<init>",
+          "parameterTypes": [
+            "java.lang.Boolean",
+            "java.lang.Object"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sun.text.resources.cldr.FormatData"
+    },
+    {
+      "type": "sun.text.resources.cldr.FormatData_en"
+    },
+    {
+      "type": "sun.text.resources.cldr.FormatData_en_US"
+    },
+    {
+      "type": "sun.util.resources.cldr.CalendarData"
+    },
+    {
+      "type": {
+        "proxy": [
+          "java.sql.Connection"
+        ]
+      }
+    }
+  ],
+  "resources": [
+    {
+      "glob": "META-INF/services/ch.qos.logback.classic.spi.Configurator"
+    },
+    {
+      "glob": "META-INF/services/java.net.spi.InetAddressResolverProvider"
+    },
+    {
+      "glob": "META-INF/services/java.net.spi.URLStreamHandlerProvider"
+    },
+    {
+      "glob": "META-INF/services/java.sql.Driver"
+    },
+    {
+      "glob": "META-INF/services/javax.xml.parsers.SAXParserFactory"
+    },
+    {
+      "glob": "META-INF/services/kotlin.reflect.jvm.internal.impl.builtins.BuiltInsLoader"
+    },
+    {
+      "glob": "META-INF/services/kotlin.reflect.jvm.internal.impl.resolve.ExternalOverridabilityCondition"
+    },
+    {
+      "glob": "META-INF/services/kotlin.reflect.jvm.internal.impl.util.ModuleVisibilityHelper"
+    },
+    {
+      "glob": "META-INF/services/org.slf4j.spi.SLF4JServiceProvider"
+    },
+    {
+      "glob": "config.properties"
+    },
+    {
+      "glob": "db/**"
+    },
+    {
+      "glob": "kotlin/annotation/annotation.kotlin_builtins"
+    },
+    {
+      "glob": "kotlin/collections/collections.kotlin_builtins"
+    },
+    {
+      "glob": "kotlin/coroutines/coroutines.kotlin_builtins"
+    },
+    {
+      "glob": "kotlin/internal/internal.kotlin_builtins"
+    },
+    {
+      "glob": "kotlin/kotlin.kotlin_builtins"
+    },
+    {
+      "glob": "kotlin/ranges/ranges.kotlin_builtins"
+    },
+    {
+      "glob": "kotlin/reflect/reflect.kotlin_builtins"
+    },
+    {
+      "glob": "logback-test.scmo"
+    },
+    {
+      "glob": "logback-test.xml"
+    },
+    {
+      "glob": "logback.scmo"
+    },
+    {
+      "glob": "logback.xml"
+    },
+    {
+      "glob": "org/postgresql/driverconfig.properties"
+    },
+    {
+      "module": "java.base",
+      "glob": "jdk/internal/icu/impl/data/icudt76b/nfc.nrm"
+    },
+    {
+      "module": "java.base",
+      "glob": "jdk/internal/icu/impl/data/icudt76b/nfkc.nrm"
+    },
+    {
+      "module": "java.base",
+      "glob": "jdk/internal/icu/impl/data/icudt76b/uprops.icu"
+    },
+    {
+      "module": "java.base",
+      "glob": "sun/net/idn/uidna.spp"
+    }
+  ]
+}
