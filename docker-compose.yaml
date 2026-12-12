@@ -11,6 +11,11 @@ services:
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
     environment: &bot-env
+      # Native image heap. The Serial GC only runs a full collection when the old generation nears
+      # -Xmx, so the cap sets how much memory the bot uses (at 192m it sat at ~145 MB of heap).
+      # MaxHeapFree returns freed chunks to the OS. PrintGC logs each collection; the "Full GC"
+      # lines show the real live size. The JVM fallback ignores this variable.
+      - NATIVE_OPTS=-Xmx128m -XX:MaxHeapFree=8m -XX:+PrintGC
       - DISCORD_TOKEN=${DISCORD_TOKEN}
       - WELCOME_WEBHOOK=${WELCOME_WEBHOOK}
       - OPENAI_KEY=${OPENAI_KEY}
