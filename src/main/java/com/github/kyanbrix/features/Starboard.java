@@ -111,13 +111,6 @@ public class Starboard extends ListenerAdapter {
 
                                 },new ErrorHandler().handle(ErrorResponse.UNKNOWN_MESSAGE,e -> log.error("Cannot retrieve this message id because it is null")));
 
-
-
-
-
-
-
-
                             }
 
 
