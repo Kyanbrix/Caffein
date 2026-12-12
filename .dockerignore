@@ -21,3 +21,7 @@ docker-compose.yaml
 .dockerignore
 
 *.log
+
+# Node renderers are not part of the Docker image
+node_modules/
+src/main/resources/node_modules/
