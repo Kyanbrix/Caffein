@@ -1,0 +1,12 @@
+# Weekly pull requests that bump the GitHub Actions used in .github/workflows.
+# Maven dependencies are left out on purpose: a bump can need new native-image metadata,
+# so those are updated by hand and checked on the native build.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
