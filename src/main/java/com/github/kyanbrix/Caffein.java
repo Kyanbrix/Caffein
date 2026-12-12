@@ -1,13 +1,10 @@
 package com.github.kyanbrix;
 
-import com.github.kyanbrix.component.ConfessionModal;
-import com.github.kyanbrix.component.StringSelectionComponent;
 import com.github.kyanbrix.component.command.CommandManager;
 import com.github.kyanbrix.component.slashcommand.*;
 import com.github.kyanbrix.config.DockerManager;
 import com.github.kyanbrix.config.database.ConnectionPool;
-import com.github.kyanbrix.features.*;
-import com.github.kyanbrix.features.chatfilter.DiscordInvitesChatFilter;
+import com.github.kyanbrix.features.Assistant;
 import com.github.kyanbrix.utils.cache.WikiCacheManager;
 import net.dv8tion.jda.api.JDA;
 import net.dv8tion.jda.api.JDABuilder;
