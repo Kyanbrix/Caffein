@@ -1,10 +1,22 @@
-# Builds the GraalVM native image on GitHub's runners (the build needs ~5–8 GB of memory, more than
-# the local Docker has) and pushes it to GitHub Container Registry. The bot's machine only pulls it:
-#   docker compose pull && docker compose up -d
-name: Native image
+# CI/CD for the bot.
+# - check: compiles and packages the jar on every push and pull request (about 1–2 minutes), so a
+#   broken build is caught before it reaches main.
+# - native + jvm: on main only, build the Docker images and push them to GitHub Container Registry.
+#   The native build needs ~5–8 GB of memory, more than the local Docker has, so it only runs here.
+#     ghcr.io/kyanbrix/caffein:latest   native image (docker compose pull && docker compose up -d)
+#     ghcr.io/kyanbrix/caffein:jvm      JVM fallback (docker compose --profile jvm up -d discord-bot-jvm)
+#   Each also gets a per-commit tag (sha-<commit> / jvm-sha-<commit>) for rolling back.
+name: Build
 
 on:
   push:
+    paths:
+      - "src/**"
+      - "pom.xml"
+      - "Dockerfile"
+      - ".dockerignore"
+      - ".github/workflows/native-image.yml"
+  pull_request:
     branches: [main]
     paths:
       - "src/**"
@@ -14,23 +26,42 @@ on:
       - ".github/workflows/native-image.yml"
   workflow_dispatch:
 
-# A newer push cancels a build still running for the same branch.
+# A newer push cancels a build still running for the same branch or pull request.
 concurrency:
-  group: native-image-${{ github.ref }}
+  group: build-${{ github.ref }}
   cancel-in-progress: true
 
 permissions:
   contents: read
-  packages: write
 
 env:
   # GHCR names must be lowercase.
   IMAGE: ghcr.io/kyanbrix/caffein
 
 jobs:
-  build:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+
+      - name: Compile and package
+        run: mvn -B -DskipTests package
+
+  native:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions:
+      contents: read
+      packages: write
     steps:
       - uses: actions/checkout@v4
 
@@ -43,8 +74,9 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       # Default target (runner): the native executable on debian:bookworm-slim.
-      # The GitHub Actions cache keeps the Maven dependency layer between runs.
-      - uses: docker/build-push-action@v6
+      # Each image has its own cache scope so the two jobs don't evict each other's layers.
+      - id: build
+        uses: docker/build-push-action@v6
         with:
           context: .
           platforms: linux/amd64
@@ -52,5 +84,61 @@ jobs:
           tags: |
             ${{ env.IMAGE }}:latest
             ${{ env.IMAGE }}:sha-${{ github.sha }}
-          cache-from: type=gha
-          cache-to: type=gha,mode=max
+          cache-from: type=gha,scope=native
+          cache-to: type=gha,mode=max,scope=native
+
+      - name: Summary
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
+          SHA: ${{ github.sha }}
+        run: |
+          {
+            echo "### Native image"
+            echo "- Tags: \`$IMAGE:latest\`, \`$IMAGE:sha-$SHA\`"
+            echo "- Digest: \`$DIGEST\`"
+            echo "- Deploy: \`docker compose pull && docker compose up -d\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  jvm:
+    needs: check
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - id: build
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          target: jvm
+          platforms: linux/amd64
+          push: true
+          tags: |
+            ${{ env.IMAGE }}:jvm
+            ${{ env.IMAGE }}:jvm-sha-${{ github.sha }}
+          cache-from: type=gha,scope=jvm
+          cache-to: type=gha,mode=max,scope=jvm
+
+      - name: Summary
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
+          SHA: ${{ github.sha }}
+        run: |
+          {
+            echo "### JVM fallback image"
+            echo "- Tags: \`$IMAGE:jvm\`, \`$IMAGE:jvm-sha-$SHA\`"
+            echo "- Digest: \`$DIGEST\`"
+            echo "- Switch: \`docker compose stop discord-bot && docker compose --profile jvm up -d discord-bot-jvm\`"
+          } >> "$GITHUB_STEP_SUMMARY"

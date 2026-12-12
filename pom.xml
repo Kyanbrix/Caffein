@@ -101,6 +101,9 @@
                                 <buildArg>-H:+AddAllCharsets</buildArg>
                                 <buildArg>-H:+ReportExceptionStackTraces</buildArg>
                                 <buildArg>-march=compatibility</buildArg>
+                                <!-- Quick build mode: fewer optimizations, much shorter and leaner build. The bot is
+                                     network-bound, so the lower peak speed doesn't show. -->
+                                <buildArg>-Ob</buildArg>
                             </buildArgs>
                         </configuration>
                     </plugin>

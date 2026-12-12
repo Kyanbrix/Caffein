@@ -29,10 +29,13 @@ services:
       - GEO_API=${GEO_API}
       - SCRAPE_API_KEY=${SCRAPE_API_KEY}
 
-  # JVM fallback, for when the native build breaks. Stop discord-bot first (same token), then:
-  #   docker compose --profile jvm up --build discord-bot-jvm
+  # JVM fallback, for when the native build breaks. CI publishes it as :jvm. Stop discord-bot
+  # first (same token), then:
+  #   docker compose --profile jvm pull && docker compose --profile jvm up -d discord-bot-jvm
+  # Add --build to build it locally from this checkout instead (fits in 2 GB).
   discord-bot-jvm:
     profiles: ["jvm"]
+    image: ghcr.io/kyanbrix/caffein:jvm
     build:
       context: .
       dockerfile: Dockerfile
