@@ -1,38 +1,70 @@
 services:
+  # Native image, built by .github/workflows/native-image.yml (the build needs more memory than
+  # this machine's Docker has). Update with: docker compose pull && docker compose up -d
   discord-bot:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    image: ghcr.io/kyanbrix/caffein:latest
+    pull_policy: always
     extra_hosts:
       - "host.docker.internal:host-gateway"
     container_name: caffeine
     restart: "no"
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
-    environment:
+    environment: &bot-env
       - DISCORD_TOKEN=${DISCORD_TOKEN}
       - WELCOME_WEBHOOK=${WELCOME_WEBHOOK}
       - OPENAI_KEY=${OPENAI_KEY}
       - TAVILY_KEY=${TAVILY_KEY}
-      - SEARCH_ENGINE_ID=$${11caac60452e14afb}
-      - GOOGLE_API_KEY=${AIzaSyAtQYsKIx2gMKzTLXUpVrJ0cucCk-BmWfU}
+      - SEARCH_ENGINE_ID=${SEARCH_ENGINE_ID}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
       - LAST_FM_API_KEY=${LAST_FM_API_KEY}
       - LAST_FM_SECRET_KEY=${LAST_FM_SECRET_KEY}
       - SPOTIFY_CLIENT_ID=${SPOTIFY_CLIENT_ID}
       - SPOTIFY_CLIENT_SECRET=${SPOTIFY_CLIENT_SECRET}
       - GEO_API=${GEO_API}
       - SCRAPE_API_KEY=${SCRAPE_API_KEY}
-    ports:
-      - "8080:8080"
 
-  cloudflare_tunnel:
-    image: cloudflare/cloudflared:latest
-    container_name: cloudflare_tunnel
-    restart: unless-stopped
+  # JVM fallback, for when the native build breaks. Stop discord-bot first (same token), then:
+  #   docker compose --profile jvm up --build discord-bot-jvm
+  discord-bot-jvm:
+    profiles: ["jvm"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: jvm
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    container_name: caffeine-jvm
+    restart: "no"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment: *bot-env
+
+  # Records native-image metadata on the JVM. Stop discord-bot first (same token), then:
+  #   docker compose --profile agent up --build native-agent
+  native-agent:
+    profiles: ["agent"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: agent
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    container_name: caffeine-agent
+    restart: "no"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./src/main/resources/META-INF/native-image/com.github.kyanbrix/caffein:/metadata
     environment:
-      - TUNNEL_TOKEN=${TUNNEL_TOKEN}
-    command: tunnel run
-    depends_on:
-      - discord-bot
-
-
+      - DISCORD_TOKEN=${DISCORD_TOKEN}
+      - WELCOME_WEBHOOK=${WELCOME_WEBHOOK}
+      - OPENAI_KEY=${OPENAI_KEY}
+      - TAVILY_KEY=${TAVILY_KEY}
+      - SEARCH_ENGINE_ID=${SEARCH_ENGINE_ID}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+      - LAST_FM_API_KEY=${LAST_FM_API_KEY}
+      - LAST_FM_SECRET_KEY=${LAST_FM_SECRET_KEY}
+      - SPOTIFY_CLIENT_ID=${SPOTIFY_CLIENT_ID}
+      - SPOTIFY_CLIENT_SECRET=${SPOTIFY_CLIENT_SECRET}
+      - GEO_API=${GEO_API}
+      - SCRAPE_API_KEY=${SCRAPE_API_KEY}

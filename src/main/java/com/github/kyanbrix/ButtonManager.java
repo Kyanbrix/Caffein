@@ -23,15 +23,8 @@ public class ButtonManager extends ListenerAdapter {
 
 
     public ButtonManager() {
-        this.addButtons(new MaleButton());
-        this.addButtons(new GayButton());
-        this.addButtons(new FemaleButton());
-        this.addButtons(new Verify());
-        this.addButtons(new CreateConfession());
-        this.addButtons(new Ticket());
         this.addButtons(new DeleteAvatarButton());
     }
-
 
     @Override
     public void onButtonInteraction(@NotNull ButtonInteractionEvent event) {
