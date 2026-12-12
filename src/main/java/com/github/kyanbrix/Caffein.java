@@ -8,7 +8,6 @@ import com.github.kyanbrix.config.DockerManager;
 import com.github.kyanbrix.config.database.ConnectionPool;
 import com.github.kyanbrix.features.*;
 import com.github.kyanbrix.features.chatfilter.DiscordInvitesChatFilter;
-import com.github.kyanbrix.utils.CallbackServer;
 import com.github.kyanbrix.utils.cache.WikiCacheManager;
 import net.dv8tion.jda.api.JDA;
 import net.dv8tion.jda.api.JDABuilder;
@@ -25,6 +24,7 @@ import org.slf4j.LoggerFactory;
 
 import java.sql.Connection;
 import java.sql.SQLException;
+import java.util.EnumSet;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -105,55 +105,33 @@ public class Caffein extends ListenerAdapter {
 
         slashmanager.addCommands(new GetUserInformation(),
                 new Wiki(),
-                new CharPage(),
                 new GetGuildInviteInfo(),
                 new ChatBot(),
                 new Imagine(),
                 new GenerateVideo(),
                 new Transcribe(),
                 new Speak(),
-                new TopArtists(),
                 new Transcribe(),
-                new RecentlyPlayingTracks(),
-                new LastFm(),
-                new SearchLyrics(),
                 new Shop(),
                 new CollectionChests()
         );
         slashmanager.addContextCommands(new Transcribe.MessageMenu());
 
-        // The Last.fm login callback; the bot still works without it, so a failure here isn't fatal
-        try {
-            new CallbackServer().start();
-        } catch (Exception e) {
-            log.error("Failed to start the callback server, so /fm link won't work", e);
-        }
 
 
         jda = JDABuilder.create(
                         System.getenv("DISCORD_TOKEN"),
                         GatewayIntent.MESSAGE_CONTENT,
-                        GatewayIntent.GUILD_MESSAGES,
-                        GatewayIntent.GUILD_PRESENCES,
-                        GatewayIntent.GUILD_MEMBERS,
-                        GatewayIntent.GUILD_INVITES,
-                        GatewayIntent.GUILD_VOICE_STATES,
-                        GatewayIntent.DIRECT_MESSAGES,
-                        GatewayIntent.GUILD_EXPRESSIONS,
-                        GatewayIntent.SCHEDULED_EVENTS,
-                        GatewayIntent.GUILD_MODERATION,
-                        GatewayIntent.DIRECT_MESSAGE_REACTIONS
+                        GatewayIntent.GUILD_MESSAGES
                 )
-                .enableCache(CacheFlag.VOICE_STATE, CacheFlag.EMOJI, CacheFlag.SCHEDULED_EVENTS,CacheFlag.STICKER)
+                .disableCache(EnumSet.allOf(CacheFlag.class))
                 .setChunkingFilter(ChunkingFilter.NONE)
                 .setMemberCachePolicy(MemberCachePolicy.NONE)
                 .setAutoReconnect(true)
-                .addEventListeners(new CommandManager(), new StringSelectionComponent(),
-                        new ButtonManager(), new InviteTracker(),
-                        new ServerVoiceLogs(), new ConfessionModal(),new Assistant(),
-                        new DiscordInvitesChatFilter(), new BumpListener(), new ServerMemberHandler(),
-                        new AntiRaid(), new AutoComplete())
-
+                .addEventListeners(new CommandManager(),
+                        new ButtonManager(),
+                        new Assistant(),
+                        new AutoComplete())
                 .addEventListeners(slashmanager, INSTANCE)
                 .setEnableShutdownHook(false)
                 .build().awaitReady();
