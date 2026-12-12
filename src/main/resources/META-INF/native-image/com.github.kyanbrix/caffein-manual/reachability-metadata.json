@@ -1,0 +1,8 @@
+{
+  "reflection": [
+    {
+      "type": "net.dv8tion.jda.api.hooks.ListenerAdapter",
+      "allDeclaredMethods": true
+    }
+  ]
+}
